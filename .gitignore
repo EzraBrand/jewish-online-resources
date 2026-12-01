@@ -9,3 +9,6 @@ build/guide-2023.txt
 source/web/
 build/jewishai-records.csv
 build/run.log
+# candidate worklists copied from third-party directories (IDH index, Jewish AI projects list)
+build/idh-index-candidates.csv
+build/jewish-ai-projects-candidates.csv
