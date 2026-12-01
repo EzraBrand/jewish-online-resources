@@ -510,6 +510,43 @@
         }
       ],
       "notes_md": []
+    },
+    {
+      "section": "Primary Texts",
+      "subsection": "Books - PDF format",
+      "group": "New in 2026",
+      "intro_md": "",
+      "notes_md": [],
+      "entries": [
+        {
+          "id": "project-zikaron",
+          "name": "Project Zikaron",
+          "name_he": "",
+          "url": "https://www.zikaron.tourolib.org/",
+          "access": "open",
+          "languages": [
+            "he",
+            "yi",
+            "en",
+            "de",
+            "ru"
+          ],
+          "summary": "Touro University Libraries' portal of scanned books, articles, manuscripts and documents on the local history of Jewish communities, arranged by town.",
+          "annotation_md": "- Search by a town's current, former or Yiddish name; more than 16,000 places worldwide, with a focus on the communities destroyed in the Holocaust.\n- A full-text search covers more than 1.2 million pages in over 30 languages (figures from the site, 1-Dec-2026).",
+          "footnotes_md": [],
+          "tags": [
+            "local-history",
+            "printed-books",
+            "holocaust"
+          ],
+          "status_note": "Checked live 1-Dec-2026.",
+          "origin": {
+            "edition": "2026",
+            "page": null,
+            "number": ""
+          }
+        }
+      ]
     }
   ]
 }

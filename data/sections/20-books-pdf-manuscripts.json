@@ -246,14 +246,14 @@
           "id": "bodleian-vatican-digitized-hebrew-manuscripts",
           "name": "Digitized Items: Hebrew Manuscripts",
           "name_he": "",
-          "url": "http://bav.bodleian.ox.ac.uk/digitized-items-hebrew-manuscripts",
+          "url": "https://digital.bodleian.ox.ac.uk/collections/hebrew/",
           "access": "open",
           "languages": ["he"],
-          "summary": "Joint Bodleian and Vatican project that digitized and freely shares selected Hebrew manuscripts from both libraries.",
-          "annotation_md": "From [the About page](http://bav.bodleian.ox.ac.uk/about-the-project): “[t]his project will make 1.5 million digitized pages freely available over the next three years. Portions of the Bodleian and Vatican Libraries’ collections of Hebrew manuscripts [...] have been selected for digitization by a team of scholars and curators from around the world.”\n\n- Based on my count, links to 773 Bodleian manuscripts, and 641 Vatican manuscripts.\n- See also here: [Hebrew Manuscripts and Printed Books](https://digital.bodleian.ox.ac.uk/collections/hebrew/), wide range of ways to browse 806 Bodleian manuscripts.",
+          "summary": "Hebrew manuscripts of the Bodleian and Vatican libraries, digitized in a joint project; the project's own site has been withdrawn, so the images are now on Digital Bodleian and the Vatican's DigiVatLib.",
+          "annotation_md": "From [the About page](http://bav.bodleian.ox.ac.uk/about-the-project): “[t]his project will make 1.5 million digitized pages freely available over the next three years. Portions of the Bodleian and Vatican Libraries’ collections of Hebrew manuscripts [...] have been selected for digitization by a team of scholars and curators from around the world.”\n\n- Based on my count, links to 773 Bodleian manuscripts, and 641 Vatican manuscripts.\n- The project site (bav.bodleian.ox.ac.uk) has since been withdrawn: it now shows a notice that the resource is no longer available. The Bodleian manuscripts are on [Digital Bodleian](https://digital.bodleian.ox.ac.uk/collections/hebrew/), the Vatican manuscripts on [DigiVatLib](https://digi.vatlib.it/).\n- See also here: [Hebrew Manuscripts and Printed Books](https://digital.bodleian.ox.ac.uk/collections/hebrew/), wide range of ways to browse 806 Bodleian manuscripts.",
           "footnotes_md": [],
           "tags": ["manuscripts"],
-          "status_note": "",
+          "status_note": "Project site withdrawn; link changed to Digital Bodleian (checked 1-Dec-2026).",
           "origin": {"edition": "2023", "page": 17, "number": "3"}
         }
       ],
