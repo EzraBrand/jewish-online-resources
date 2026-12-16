@@ -124,6 +124,32 @@
             "page": null,
             "number": ""
           }
+        },
+        {
+          "id": "high-recall-ocr-search",
+          "name": "High-Recall OCR Search",
+          "name_he": "",
+          "url": "https://high-recall-search.netlify.app/",
+          "access": "open",
+          "languages": [
+            "he",
+            "yi"
+          ],
+          "summary": "Search tool for scanned Hebrew and Yiddish books that looks in all the alternative readings of the OCR, not only the best one, so fewer occurrences are lost.",
+          "annotation_md": "- The viewer searches \"across all OCR alternatives\" and shows the hits on the page image, by score or by order; a sample document is loaded for a first try.\n- \"Data Prep\" runs the OCR pipeline on your own PDF or ZIP of images (up to 500 MB and 1,000 pages): Tesseract and Kraken, with an optional language model, at three quality levels. Settings: modern Hebrew, rabbinic Hebrew or Yiddish; square print, Rashi print or manuscript.\n- The page does not name its maker; the contact address is at Dicta.",
+          "footnotes_md": [],
+          "tags": [
+            "search",
+            "ocr-htr",
+            "printed-books",
+            "ai"
+          ],
+          "status_note": "Checked live 16-Dec-2026.",
+          "origin": {
+            "edition": "2026",
+            "page": null,
+            "number": ""
+          }
         }
       ],
       "notes_md": []
@@ -472,6 +498,63 @@
             "page": null,
             "number": ""
           }
+        },
+        {
+          "id": "midrash-manuscript-search",
+          "name": "MiDRASH Manuscript Search",
+          "name_he": "",
+          "url": "https://mssearch.midrash.eu/",
+          "access": "open",
+          "languages": [
+            "he",
+            "arc",
+            "jrb"
+          ],
+          "summary": "Full-text search over the MiDRASH project's machine readings of 2,932 Hebrew manuscripts in the Vatican Library, the Bibliothèque nationale de France and the Oxford libraries, with the page images.",
+          "annotation_md": "- A research tool of the MiDRASH project (see MiDRASH in the AI part; for the Cairo Geniza see Dicta Genizah Search, above), by EPHE-PSL (Daniel Stökl Ben Ezra, Benjamin Kiessling, Luigi Bambaci) and Bar-Ilan University (Avi Shmidman, Ephraim Meiri, Ometz Shmidman). The same site is also at [mssearch-erc.netlify.app](https://mssearch-erc.netlify.app/).\n- Scope given on the site: Vatican Library (754 manuscripts), Bibliothèque nationale de France (1,361) and the Oxford libraries (817). The Vatican and BnF texts were read again by further models and corrected with a language model; the Oxford texts are a first machine reading only. 573 BnF manuscripts have text but no page images yet.\n- A line is found through any of its machine readings and opens on the library's image of the page. Three search levels: the words as typed, a search that allows for the usual misreadings of the recognition, and one that also allows for other spellings. Also: word-by-word search, a list of the catalogued works with their copies and synopses, and a suggested form of citation.\n- The site's own warning: the readings have not been checked by hand, and \"a search that finds nothing does not show that a text is absent from these manuscripts\".",
+          "footnotes_md": [],
+          "tags": [
+            "manuscripts",
+            "search",
+            "ocr-htr",
+            "transcription",
+            "ai",
+            "digital-humanities"
+          ],
+          "status_note": "Checked live 16-Dec-2026 at the mssearch-erc.netlify.app address.",
+          "origin": {
+            "edition": "2026",
+            "page": null,
+            "number": ""
+          }
+        },
+        {
+          "id": "midrash-atlas",
+          "name": "MiDRASH Atlas",
+          "name_he": "אטלס מדרש",
+          "url": "https://catalog.midrash-catalog.workers.dev/",
+          "access": "open",
+          "languages": [
+            "he",
+            "en"
+          ],
+          "summary": "Linked-data explorer of the manuscripts and printed editions of midrashic works: records, a map, a timeline and line-by-line transcriptions.",
+          "annotation_md": "- Developed at the eLijah Lab, University of Haifa, as part of the MiDRASH project (see MiDRASH in the AI part). Interface in Hebrew and English.\n- Figures on the site (data version of 9-Dec-2026): 399 manuscripts and 265 printed editions from 58 libraries and collections, 83 places of writing and printing, 13 centuries, and about 55,000 statements, each tagged with its source.\n- 354 items have a full facsimile; 12 of them have a line-by-line transcription. Browse by record, by map (place of writing, printing and present library) or by century and script tradition.\n- The site says it is in active development.",
+          "footnotes_md": [],
+          "tags": [
+            "midrash",
+            "manuscripts",
+            "printed-books",
+            "catalog",
+            "visualization",
+            "digital-humanities"
+          ],
+          "status_note": "Checked live 16-Dec-2026.",
+          "origin": {
+            "edition": "2026",
+            "page": null,
+            "number": ""
+          }
         }
       ],
       "notes_md": []
@@ -502,6 +585,36 @@
             "transcription"
           ],
           "status_note": "Transcription complete (per the site). Checked live 21-Oct-2026.",
+          "origin": {
+            "edition": "2026",
+            "page": null,
+            "number": ""
+          }
+        },
+        {
+          "id": "learn-samaritan-script",
+          "name": "Learn the Samaritan Script",
+          "name_he": "",
+          "url": "https://djstoekl.github.io/Samaritan/samaritan-script.html",
+          "access": "open",
+          "languages": [
+            "he",
+            "arc",
+            "ar",
+            "en"
+          ],
+          "summary": "Step-by-step course in reading the Samaritan script, with practice on letters, words and lines cut from real manuscripts, and a viewer of a whole Samaritan Pentateuch codex.",
+          "annotation_md": "- By Daniel Stökl and Luigi Bambaci (EPHE-PSL), MiDRASH project; shown with the poster \"The Good Samaritan: Towards a Dataset and a Toolbox\" (Wonders of Computational Manuscriptology, Tel Aviv University, 13-14 December 2026).\n- Six levels: printed script, then letters and words from MS Dublin, Chester Beatty Library, Heb 751, then lines of the Pentateuch, of the Samaritan Aramaic Targum (Vat. sam. 2), of *Memar Marqah* and of the Arabic translation in Samaritan script. You transcribe into Hebrew square, Paleo-Hebrew, Arabic or Syriac letters.\n- The manuscript viewer has the 624 pages of Chester Beatty 751 aligned line by line (15,491 lines) with the text of the Samaritanus project (S. Schorch, Halle).",
+          "footnotes_md": [],
+          "tags": [
+            "samaritan",
+            "manuscripts",
+            "transcription",
+            "ocr-htr",
+            "hebrew-language",
+            "digital-humanities"
+          ],
+          "status_note": "Checked live 16-Dec-2026.",
           "origin": {
             "edition": "2026",
             "page": null,
@@ -547,6 +660,41 @@
           }
         }
       ]
+    },
+    {
+      "section": "Primary Texts",
+      "subsection": "Books - text format - scholarly editions",
+      "group": "New in 2026",
+      "intro_md": "",
+      "entries": [
+        {
+          "id": "valediction-of-moses-synoptic-edition",
+          "name": "The Valediction of Moses: A Critical Synoptic Edition with Commentary",
+          "name_he": "",
+          "url": "https://dershowitz.net/valediction",
+          "access": "open",
+          "languages": [
+            "he",
+            "en"
+          ],
+          "summary": "Idan Dershowitz's interactive synoptic edition of the \"Valediction of Moses\" (the Shapira Deuteronomy text) beside the Masoretic Text, Samaritan Pentateuch, Septuagint and Peshitta.",
+          "annotation_md": "- The interactive second edition of chapter 7 of Dershowitz's *The Valediction of Moses* (Mohr Siebeck, 2021).\n- Views: overview map, unit map, synoptic view, full detail, manuscript layout and a Paleo-Hebrew view; filters for transpositions and for semantic, orthographic and divine-name variants; an English translation.\n- Has a panel for questions to an AI model (limited to 20 questions per visitor per day).",
+          "footnotes_md": [],
+          "tags": [
+            "bible",
+            "critical-edition",
+            "visualization",
+            "digital-humanities"
+          ],
+          "status_note": "Checked live 16-Dec-2026.",
+          "origin": {
+            "edition": "2026",
+            "page": null,
+            "number": ""
+          }
+        }
+      ],
+      "notes_md": []
     }
   ]
 }

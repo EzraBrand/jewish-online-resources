@@ -714,6 +714,31 @@
             "page": null,
             "number": ""
           }
+        },
+        {
+          "id": "erc-midrash-github",
+          "name": "ERC-Midrash on GitHub",
+          "name_he": "",
+          "url": "https://github.com/ERC-Midrash",
+          "access": "open",
+          "languages": [
+            "he",
+            "arc"
+          ],
+          "summary": "The MiDRASH project's public code: segmentation of rabbinic texts, a rabbinic lexicon, an evaluation of Jewish Aramaic models and a treebank of post-rabbinic Hebrew.",
+          "annotation_md": "- Four public repositories on 16-Dec-2026: `rabbinic_chunker` (\"well-polished segmentation algorithms of Rabbinic texts\"), `rabbinic-lex`, `ja-models-eval` and `UD_Hebrew-PostRab`. Only the first has a description; the other three are described here from their names.",
+          "footnotes_md": [],
+          "tags": [
+            "ai",
+            "api",
+            "digital-humanities"
+          ],
+          "status_note": "Checked live 16-Dec-2026.",
+          "origin": {
+            "edition": "2026",
+            "page": null,
+            "number": ""
+          }
         }
       ],
       "notes_md": []
